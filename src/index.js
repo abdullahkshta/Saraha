@@ -5,9 +5,9 @@ import { errHandler, rateLimitMD, corsMD } from "./common/index.js";
 import { authRouter, messageRouter, userRouter } from "./module/index.js";
 import helmet from "helmet";
 const app = express();
-app.use(helmet());
+// app.use(helmet());
 // app.use(await rateLimitMD({ limit: 3, timeS: 500 }))
-app.use(corsMD());
+// app.use(corsMD());
 app.use(express.json());
 
 app.use("/user", userRouter);
